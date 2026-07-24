@@ -100,7 +100,20 @@ The analysis includes visualizations such as:
 - Content Rating Distribution
 - Reviews vs Installs
 - Correlation Heatmap
+### Rating Distribution
+![Rating Distribution](outputs/images/rating_distribution.png)
 
+### Top App Categories
+![Top Categories](outputs/images/top_categories.png)
+
+### Reviews vs Installs
+![Reviews vs Installs](outputs/images/reviews_vs_installs.png)
+
+### Correlation Heatmap
+![Correlation Heatmap](outputs/images/correlation_heatmap.png)
+
+### Free vs Paid Apps
+![Free vs Paid Apps](outputs/images/free_vs_paid.png)
 ---
 
 ## 💼 Skills Demonstrated
